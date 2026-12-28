@@ -19,7 +19,7 @@ Our team has worked in travel since 2000. From our office in Mulund West, we pla
 
 ## Travel planning guides
 
-These guides from our Mulund West team include example itineraries, cost comparisons and checklists. Select a service to open its guide.
+These guides from our Mulund West team include example itineraries, cost comparisons and checklists. Select a service to open its guide. For destination ideas and practical planning advice, visit the [People Holidays travel blog](https://peopleholidaysmumbai.blogspot.com/).
 
 | Service | What you can do with the guide |
 |---|---|
@@ -151,6 +151,5 @@ You can find People Holidays on Google Maps and Trustpilot and TripAdvisor. Our 
 * LinkedIn: https://www.linkedin.com/in/people-holidays/
 * YouTube: https://www.youtube.com/@PeopleHolidays
 * Pinterest: https://in.pinterest.com/peopleholidaysm/
-* Blog: https://peopleholidaysmumbai.blogspot.com/
 * Trustpilot: https://www.trustpilot.com/review/peopleholidays.in
 * TripAdvisor: https://www.tripadvisor.in/Attraction_Review-g304554-d34758560-Reviews-People_Holidays-Mumbai_Maharashtra.html

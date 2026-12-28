@@ -35,6 +35,10 @@ If travelling from Mumbai with seven nights available, ask for one route with tw
 
 Add a budget range for everyone together. If relatives plan to join from another city, ask for a separate flight estimate for each starting point.
 
+### Check the busiest day before choosing a hotel
+
+Trace the route from breakfast to the first outing, lunch and the return to your room. If a better location saves two long transfers, ask how much time that gives you at the places you care about. Our article on [how the itinerary shapes a holiday](https://peopleholidaysmumbai.blogspot.com/2026/06/why-the-right-itinerary-matters-more-than-the-right-hotel.html) explains what to compare beyond the hotel rating.
+
 ## Which guide should I open next?
 
 | Your first decision | Start here |
