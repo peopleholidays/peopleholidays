@@ -37,7 +37,7 @@ These guides from our Mulund West team include example itineraries, cost compari
 | [Small group and private tours](https://github.com/peopleholidays/customised-europe-tour-packages-from-mumbai/blob/main/guides/small-group-private-tours.md) | Compare transport, guide arrangements and group costs |
 | [NRI travel planning in India](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/nri-travel-planning-india.md) | Coordinate international arrivals, family visits and a yatra |
 | [Multigenerational family holidays](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/multigenerational-family-holidays.md) | Plan a day for grandparents, parents and children |
-| [Customised travel planning](https://github.com/peopleholidays/peopleholidays/blob/main/guides/customised-travel-planning.md) | Copy a trip brief and compare two quotations |
+| [Customised travel planning](https://github.com/peopleholidays/peopleholidays/blob/main/guides/customised-travel-planning.md) | Compare destinations and quotations for the same dates and budget |
 
 ## Travel collections
 
