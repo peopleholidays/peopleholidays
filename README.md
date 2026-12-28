@@ -24,8 +24,8 @@ These guides from our Mulund West team include example itineraries, cost compari
 | Service | What you can do with the guide |
 |---|---|
 | [Europe van tours from Mumbai](https://github.com/peopleholidays/customised-europe-tour-packages-from-mumbai/blob/main/guides/europe-van-tours.md) | Compare a private van with an escorted coach tour |
-| [Family holiday packages](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/family-holiday-packages.md) | Choose a route around school holidays and room needs |
-| [Fixed departure tours](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/fixed-departure-tours.md) | Check departure status, joining points and total costs |
+| [Family holiday packages](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/family-holiday-packages.md) | Compare sample routes, family room options and school holiday dates |
+| [Guaranteed international departures for 2027](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/fixed-departure-tours.md) | Find dates by month and compare joining points and total costs |
 | [Visa assistance](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/visa-assistance.md) | Organise a document review for each traveller |
 | [Travel insurance](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/travel-insurance.md) | Compare policy terms and record the insurer’s written answers |
 | [Weekend getaways from Mumbai](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/weekend-getaways-from-mumbai.md) | Work out how much time you’ll have on a two- or three-night break |
