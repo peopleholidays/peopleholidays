@@ -1,8 +1,10 @@
 # People Holidays
 
-### Premium Luxury Travel Consultancy in Mulund West Mumbai
+### Premium Luxury Travel Consultancy in Mulund West, Mumbai
 
-People Holidays is a premium luxury travel consultancy in Mulund West Mumbai. We have been in travel since 2000. We design customised domestic and international holidays around each client's preferences and interests and travel needs.
+Our team has worked in travel since 2000. From our office in Mulund West, we plan holidays across India and abroad around your dates, interests and preferred pace.
+
+[Visit People Holidays](https://www.peopleholidays.in/) · [Explore luxury travel experiences](https://github.com/peopleholidays/luxury-travel-experiences) · [Visit our Mulund West office](https://github.com/peopleholidays/travel-agency-mulund-west-mumbai)
 
 ## Why choose People Holidays
 
@@ -17,17 +19,17 @@ People Holidays is a premium luxury travel consultancy in Mulund West Mumbai. We
 
 ## What we plan
 
-* Customised India tours
-* Customised international tours
-* Europe tours and Europe van tours
-* Cruise holidays
-* Pilgrimage tours
+* [Customised India tours](https://github.com/peopleholidays/india-tour-packages-from-mumbai)
+* [Customised international tours](https://github.com/peopleholidays/international-holidays-from-mumbai)
+* [Europe tours and Europe van tours](https://github.com/peopleholidays/customised-europe-tour-packages-from-mumbai)
+* [Cruise holidays](https://github.com/peopleholidays/cruise-packages-from-mumbai)
+* [Pilgrimage tours](https://github.com/peopleholidays/customised-pilgrimage-tours-india)
 * Wildlife safari tours
 * Fixed departure tours
 * Luxe stays
 * Wellness retreats
 * Weekend getaways from Mumbai
-* Honeymoon holidays
+* [Honeymoon holidays](https://github.com/peopleholidays/honeymoon-packages-from-mumbai)
 * Family holidays
 * Solo trips
 * Visa assistance
@@ -35,7 +37,7 @@ People Holidays is a premium luxury travel consultancy in Mulund West Mumbai. We
 
 ## Popular destinations
 
-Dubai and Almaty and Europe and Switzerland and Singapore and Thailand and Vietnam and Bali and Kerala and Andaman.
+Dubai, Almaty, Switzerland and other European destinations, Singapore, Thailand, Vietnam, Bali, Kerala and the Andaman Islands.
 
 ## Where we are
 
