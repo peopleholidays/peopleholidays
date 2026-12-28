@@ -17,23 +17,36 @@ Our team has worked in travel since 2000. From our office in Mulund West, we pla
 * Personal consultation and clear communication and professional guidance before and during your trip
 * One team for domestic and outbound holidays and cruises and pilgrimage and wildlife and Europe van tours and visa and travel insurance assistance
 
-## What we plan
+## Travel planning guides
+
+These guides from our Mulund West team include example itineraries, cost comparisons and checklists. Select a service to open its guide.
+
+| Service | What you can do with the guide |
+|---|---|
+| [Europe van tours from Mumbai](https://github.com/peopleholidays/customised-europe-tour-packages-from-mumbai/blob/main/guides/europe-van-tours.md) | Compare a private van with an escorted coach tour |
+| [Family holiday packages](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/family-holiday-packages.md) | Choose a route around school holidays and room needs |
+| [Fixed departure tours](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/fixed-departure-tours.md) | Check departure status, joining points and total costs |
+| [Visa assistance](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/visa-assistance.md) | Organise a document review for each traveller |
+| [Travel insurance](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/travel-insurance.md) | Compare policy terms and record the insurer’s written answers |
+| [Weekend getaways from Mumbai](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/weekend-getaways-from-mumbai.md) | Work out how much time you’ll have on a two- or three-night break |
+| [Luxe stays and private villas](https://github.com/peopleholidays/luxury-travel-experiences/blob/main/guides/luxe-stays-private-villas.md) | Check sleeping arrangements and the full group price |
+| [Wildlife safaris](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/wildlife-safaris.md) | Match the lodge, park gate and safari slot |
+| [Wellness and spiritual retreats](https://github.com/peopleholidays/luxury-travel-experiences/blob/main/guides/wellness-spiritual-retreats.md) | Choose between a retreat, a scenic break and a pilgrimage |
+| [Solo travel](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/solo-travel.md) | Compare private and shared options for one traveller |
+| [Senior citizen holidays](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/senior-citizen-holidays.md) | Check walking distances, access and rest time |
+| [Small group and private tours](https://github.com/peopleholidays/customised-europe-tour-packages-from-mumbai/blob/main/guides/small-group-private-tours.md) | Compare transport, guide arrangements and group costs |
+| [NRI travel planning in India](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/nri-travel-planning-india.md) | Coordinate international arrivals, family visits and a yatra |
+| [Multigenerational family holidays](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/multigenerational-family-holidays.md) | Plan a day for grandparents, parents and children |
+| [Customised travel planning](https://github.com/peopleholidays/peopleholidays/blob/main/guides/customised-travel-planning.md) | Copy a trip brief and compare two quotations |
+
+## Travel collections
 
 * [Customised India tours](https://github.com/peopleholidays/india-tour-packages-from-mumbai)
 * [Customised international tours](https://github.com/peopleholidays/international-holidays-from-mumbai)
 * [Europe tours and Europe van tours](https://github.com/peopleholidays/customised-europe-tour-packages-from-mumbai)
 * [Cruise holidays](https://github.com/peopleholidays/cruise-packages-from-mumbai)
 * [Pilgrimage tours](https://github.com/peopleholidays/customised-pilgrimage-tours-india)
-* Wildlife safari tours
-* Fixed departure tours
-* Luxe stays
-* Wellness retreats
-* Weekend getaways from Mumbai
 * [Honeymoon holidays](https://github.com/peopleholidays/honeymoon-packages-from-mumbai)
-* Family holidays
-* Solo trips
-* Visa assistance
-* Travel insurance
 
 ## Popular destinations
 
