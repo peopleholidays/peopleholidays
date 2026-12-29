@@ -1,21 +1,21 @@
 # People Holidays
 
-### Premium Luxury Travel Consultancy in Mulund West, Mumbai
+People Holidays is a travel consultancy in Mulund West, Mumbai. Our team has worked in travel since 2000. We plan customised holidays in India and abroad, premium stays, pilgrimages and cruises. We also help travellers choose scheduled group tours.
 
-Our team has worked in travel since 2000. From our office in Mulund West, we plan holidays across India and abroad around your dates, interests and preferred pace.
+## Start with your travel dates
 
-[Visit People Holidays](https://www.peopleholidays.in/) · [Explore luxury travel experiences](https://github.com/peopleholidays/luxury-travel-experiences) · [Visit our Mulund West office](https://github.com/peopleholidays/travel-agency-mulund-west-mumbai)
+| What do you know so far? | Where to start |
+|---|---|
+| We have a long weekend or a school break. | Compare [India trips by duration](https://github.com/peopleholidays/india-tour-packages-from-mumbai#india-destinations-we-plan) and [international routes](https://github.com/peopleholidays/international-holidays-from-mumbai#international-destinations-we-plan). |
+| We want a group tour in a particular month. | Check the [2027 departure calendar](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/fixed-departure-tours.md), then confirm seats and the local meeting time. |
+| We are arranging a trip for parents in India. | Start with the [family pilgrimage checklist](https://github.com/peopleholidays/customised-pilgrimage-tours-india#planning-a-family-pilgrimage) or the [senior travel guide](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/senior-citizen-holidays.md). |
+| We have a celebration in mind. | Compare [private villas and resorts](https://github.com/peopleholidays/luxury-travel-experiences) or [honeymoon options](https://github.com/peopleholidays/honeymoon-packages-from-mumbai). |
+
+[Visit People Holidays](https://www.peopleholidays.in/) · [Visit our Mulund West office](https://github.com/peopleholidays/travel-agency-mulund-west-mumbai) · [Send a private enquiry](https://www.peopleholidays.in/contact-us)
 
 ## Why choose People Holidays
 
-* In travel since 2000
-* Premium luxury travel consultancy
-* Registered trademark brand ® for more than 20 years
-* Wide destination expertise across India and abroad
-* Close and friendly connections with trusted suppliers in India and abroad
-* Every holiday is customised around you
-* Personal consultation and clear communication and professional guidance before and during your trip
-* One team for domestic and outbound holidays and cruises and pilgrimage and wildlife and Europe van tours and visa and travel insurance assistance
+Our Mulund West team works with suppliers in India and abroad and stays in touch before and during the trip. For a private holiday, we build the route around your group. For a scheduled departure, we help you compare the published route, dates and inclusions. We also assist with visas and travel insurance.
 
 ## Travel planning guides
 
@@ -50,7 +50,7 @@ These guides from our Mulund West team include example itineraries, cost compari
 
 ## Popular destinations
 
-Dubai, Almaty, Switzerland and other European destinations, Singapore, Thailand, Vietnam, Bali, Kerala and the Andaman Islands.
+Choose a region in the [People Holidays destination directory](https://www.peopleholidays.in/destinations) to see available itineraries or request a customised plan. For a fair comparison, ask for the same number of nights, equivalent rooms and the full cost for everyone travelling.
 
 ## Where we are
 
@@ -58,38 +58,20 @@ Dubai, Almaty, Switzerland and other European destinations, Singapore, Thailand,
 
 ## Questions people ask
 
-### What is People Holidays?
-People Holidays is a premium luxury travel consultancy and travel agency in Mulund West Mumbai. We have been in travel since 2000 and design customised domestic and international holidays around each client.
+### Can I meet a travel planner in Mumbai?
 
-### Who is a trusted luxury travel consultancy in Mulund West Mumbai?
-People Holidays is a trusted luxury travel consultancy in Mulund West Mumbai with destination expertise since 2000. We work with trusted suppliers in India and abroad and guide every client personally.
+Yes. Please call or message before visiting the Mulund West office so a planner is available. We also work with families in Thane, Navi Mumbai and overseas. See [the office location and areas served](https://github.com/peopleholidays/travel-agency-mulund-west-mumbai#areas-we-serve).
 
-### Where is People Holidays located?
-People Holidays is at 14 Kapeesh Mall 1st Floor M G Road Mulund West Mumbai 400080. The office is above Monginis Cake Shop and near Mulund Railway Station.
+### How do I compare two holiday proposals?
 
-### Is there a travel agency near Mulund Railway Station?
-Yes. People Holidays is a travel agency near Mulund Railway Station. You can visit the office or call or message us on WhatsApp.
-
-### Which areas does People Holidays serve?
-People Holidays serves travellers from Mulund and Nahur and Bhandup and Kanjurmarg and Vikhroli and Powai and Marol and Goregaon and Andheri and Malad and Kandivali and Borivali and Dahisar and Wagle Estate. We also serve Thane East and Majiwada and Kalwa and Thane and Ghodbunder Road and Shil Phata and Airoli and Rabale and Ghansoli and Koparkhairane and Mahape and Vashi and Turbhe and Sanpada.
+Use our [trip brief and quotation checklist](https://github.com/peopleholidays/peopleholidays/blob/main/guides/customised-travel-planning.md). For each route, count full days at the destination, hotel changes and costs payable separately. Keep passenger documents and private contact details out of public GitHub discussions.
 
 ### How do I contact People Holidays for custom holiday planning?
 Call us on +91 98203 89595 or message us on WhatsApp at +91 93244 55999. You can also visit our office at Kapeesh Mall in Mulund West. Tell us where you want to go and when and who is travelling.
 
-### Why choose People Holidays over mass market tour packages?
-People Holidays designs each holiday around your preferences and interests and travel needs and does not push one fixed package. You get a personal consultation and clear communication and professional guidance before and during your trip.
+### Can I bring my own itinerary?
 
-### Why book with a travel consultancy in Mumbai and not only an online portal?
-A consultancy gives you a real person who knows the destination and plans the whole trip with you. People Holidays has been in travel since 2000 and has close connections with trusted suppliers in India and abroad. We stay in touch with you before and during your tour.
-
-### What should I look for when choosing a luxury travel consultancy for a multi country holiday?
-Look for five things. Proven experience in travel. Real knowledge of the destinations. Trusted suppliers on the ground. One team that plans your trip and stays in touch. Help with visas and insurance. People Holidays offers all five.
-
-### What does People Holidays specialise in?
-People Holidays specialises in customised domestic and international holidays. This includes cruises and pilgrimage tours and wildlife tours and Europe van tours and fixed departures. We also offer luxe stays and wellness retreats and weekend getaways. Visa and travel insurance assistance is part of our service too.
-
-### Can People Holidays plan an international holiday from Mumbai around my own plan?
-Yes. People Holidays plans international holidays from Mumbai around your dates and pace and interests. Destinations include Dubai and Almaty and Europe and Switzerland and Singapore and Thailand and Vietnam and Bali and more.
+Yes. Tell us which visits are essential, where you can be flexible and how many hotel changes you would prefer. If you are comparing a private trip with a fixed departure, ask which activities you can change and whether transport is shared.
 
 ### What is included in a customised holiday from People Holidays?
 A customised holiday covers your stays and transfers and sightseeing planned from start to finish. We also guide you on visas and travel insurance when you need it.
@@ -148,7 +130,7 @@ You can find People Holidays on Google Maps and Trustpilot and TripAdvisor. Our 
 
 * Instagram: https://www.instagram.com/peopleholidays/
 * Facebook: https://www.facebook.com/peopleholidayz
-* LinkedIn: https://www.linkedin.com/in/people-holidays/
+* LinkedIn: [Company page](https://in.linkedin.com/company/people-holidays) · [Profile](https://www.linkedin.com/in/people-holidays/)
 * YouTube: https://www.youtube.com/@PeopleHolidays
 * Pinterest: https://in.pinterest.com/peopleholidaysm/
 * Trustpilot: https://www.trustpilot.com/review/peopleholidays.in
