@@ -64,6 +64,8 @@ Trace the route from breakfast to the first outing, lunch and the return to your
 
 [Send your brief privately to People Holidays in Mulund West](https://www.peopleholidays.in/contact-us)
 
+[Draft a WhatsApp enquiry to People Holidays](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20guide%20on%20customised%20travel%20planning.%20Could%20you%20suggest%20two%20itineraries%20for%20the%20same%20dates%20and%20budget%3F) · Add your departure city, travel window and budget range.
+
 ---
 
 [People Holidays · All travel guides](../README.md)
