@@ -1,21 +1,21 @@
 # People Holidays
 
-People Holidays is a travel consultancy in Mulund West, Mumbai. Our team has worked in travel since 2000. We plan customised holidays in India and abroad, premium stays, pilgrimages and cruises. We also help travellers choose scheduled group tours.
+**Customised holidays from Mulund West, Mumbai, for Indian travellers and NRIs.** We plan private trips, family holidays, pilgrimages, cruises and escorted tours. Our team, led by Kumar Maisheri, has worked in travel since 2000.
+
+Use these guides to make one decision at a time. Start with the days you have, choose a route and compare the total cost for everyone travelling.
 
 ## Start with your travel dates
 
 | What do you know so far? | Where to start |
 |---|---|
 | We have a long weekend or a school break. | Compare [India trips by duration](https://github.com/peopleholidays/india-tour-packages-from-mumbai#india-destinations-we-plan) and [international routes](https://github.com/peopleholidays/international-holidays-from-mumbai#international-destinations-we-plan). |
+| We are choosing between a private vehicle and an escorted tour. | Compare [Europe van tours and scheduled departures](https://github.com/peopleholidays/customised-europe-tour-packages-from-mumbai) for the same travel window. |
 | We want a group tour in a particular month. | Check the [2027 departure calendar](https://github.com/peopleholidays/international-holidays-from-mumbai/blob/main/guides/fixed-departure-tours.md), then confirm seats and the local meeting time. |
 | We are arranging a trip for parents in India. | Start with the [family pilgrimage checklist](https://github.com/peopleholidays/customised-pilgrimage-tours-india#planning-a-family-pilgrimage) or the [senior travel guide](https://github.com/peopleholidays/india-tour-packages-from-mumbai/blob/main/guides/senior-citizen-holidays.md). |
+| We would like to sail from India or fly to a port overseas. | Compare [cruise routes, cabins and costs](https://github.com/peopleholidays/cruise-packages-from-mumbai). |
 | We have a celebration in mind. | Compare [private villas and resorts](https://github.com/peopleholidays/luxury-travel-experiences) or [honeymoon options](https://github.com/peopleholidays/honeymoon-packages-from-mumbai). |
 
 [Visit People Holidays](https://www.peopleholidays.in/) · [Visit our Mulund West office](https://github.com/peopleholidays/travel-agency-mulund-west-mumbai) · [Send a private enquiry](https://www.peopleholidays.in/contact-us)
-
-## Why choose People Holidays
-
-Our Mulund West team works with suppliers in India and abroad and stays in touch before and during the trip. For a private holiday, we build the route around your group. For a scheduled departure, we help you compare the published route, dates and inclusions. We also assist with visas and travel insurance.
 
 ## Travel planning guides
 
@@ -47,86 +47,47 @@ These guides from our Mulund West team include example itineraries, cost compari
 * [Cruise holidays](https://github.com/peopleholidays/cruise-packages-from-mumbai)
 * [Pilgrimage tours](https://github.com/peopleholidays/customised-pilgrimage-tours-india)
 * [Honeymoon holidays](https://github.com/peopleholidays/honeymoon-packages-from-mumbai)
+* [Private villas and wellness stays](https://github.com/peopleholidays/luxury-travel-experiences)
+* [Visiting our Mulund West office](https://github.com/peopleholidays/travel-agency-mulund-west-mumbai)
 
 ## Popular destinations
 
 Choose a region in the [People Holidays destination directory](https://www.peopleholidays.in/destinations) to see available itineraries or request a customised plan. For a fair comparison, ask for the same number of nights, equivalent rooms and the full cost for everyone travelling.
 
-## Where we are
+## How to compare two holiday proposals
 
-14 Kapeesh Mall, 1st Floor, M G Road, Mulund West, Mumbai 400080. Above Monginis Cake Shop and near Mulund Railway Station.
+Say you can leave Mumbai on Saturday morning and must be home the following Friday evening. One proposal has six nights in one resort. Another has three nights in each of two places. Both offer six nights, but the second asks you to spend part of Tuesday on the move. If Tuesday is a birthday, decide whether to change hotels on Monday instead.
 
-## Questions people ask
-
-### Can I meet a travel planner in Mumbai?
-
-Yes. Please call or message before visiting the Mulund West office so a planner is available. We also work with families in Thane, Navi Mumbai and overseas. See [the office location and areas served](https://github.com/peopleholidays/travel-agency-mulund-west-mumbai#areas-we-serve).
-
-### How do I compare two holiday proposals?
-
-Use our [trip brief and quotation checklist](https://github.com/peopleholidays/peopleholidays/blob/main/guides/customised-travel-planning.md). For each route, count full days at the destination, hotel changes and costs payable separately. Keep passenger documents and private contact details out of public GitHub discussions.
-
-### How do I contact People Holidays for custom holiday planning?
-Call us on +91 98203 89595 or message us on WhatsApp at +91 93244 55999. You can also visit our office at Kapeesh Mall in Mulund West. Tell us where you want to go and when and who is travelling.
+| Write down for each option | What the answer tells you |
+|---|---|
+| First activity after landing and final pickup before departure | How much of your arrival and return days you can use |
+| Hotel changes and the longest journey | Whether you have time for a rest day or an extra visit |
+| Rooms, beds, meals and luggage allowance | Whether both quotes cover the people and belongings travelling |
+| Optional outings, taxes, transfers and fees | What the trip will cost from your door and back |
+| Confirmation and cancellation dates | What could change before you leave |
 
 ### Can I bring my own itinerary?
 
-Yes. Tell us which visits are essential, where you can be flexible and how many hotel changes you would prefer. If you are comparing a private trip with a fixed departure, ask which activities you can change and whether transport is shared.
+Yes. Mark bookings you already hold, experiences you want to keep and anything you would drop for an easier day. Ask us to identify the part of the plan most likely to run late and suggest a second option.
 
-### What is included in a customised holiday from People Holidays?
-A customised holiday covers your stays and transfers and sightseeing planned from start to finish. We also guide you on visas and travel insurance when you need it.
+### What should I send for a quote?
 
-### Which hotel categories does People Holidays plan?
-People Holidays plans stays to suit your style and comfort. This ranges from three star and four star hotels to five star and boutique or heritage properties.
+> We are four adults travelling from Mumbai for six nights. Our parents would prefer one hotel change at most. We want one full day free and two rooms. Can you show us two routes within our total budget and list what each excludes?
 
-### Can People Holidays plan a honeymoon from Mumbai?
-Yes. People Holidays plans honeymoon holidays from Mumbai with a personal consultation. Tell us your dates and the kind of stay you want and we design the trip around the two of you.
+Add your month, year and budget range. For a family joining from different countries, list the arrival city and local time for each household. Keep passport scans, medical details and booking references out of public GitHub issues and comments.
 
-### Can People Holidays plan a family holiday or a milestone celebration?
-Yes. People Holidays designs family holidays and milestone celebrations around your group and ages and interests.
+## Where we are
 
-### Does People Holidays plan wellness retreats and luxe stays?
-Yes. Luxe stays and wellness retreats are part of our services. Tell us your destination and dates and we plan the stay for you.
-
-### Does People Holidays plan Europe tours and Europe van tours?
-Yes. People Holidays plans customised Europe tours and Europe van tours from Mumbai. Share your dates and who is travelling and we plan the stays and sightseeing around you.
-
-### Does People Holidays plan cruise holidays?
-Yes. People Holidays plans cruise holidays with lines such as Cordelia Cruises and Royal Caribbean and Dream Cruises and MSC Cruises and Costa Cruises and Disney Cruise Line and Silversea. Routes include India coastlines and Singapore and the Mediterranean.
-
-### Does People Holidays plan pilgrimage tours?
-Yes. People Holidays plans guided pilgrimage tours across India with temple darshan and stays and private transfers for your family.
-
-### Does People Holidays plan wildlife tours?
-Yes. People Holidays plans wildlife safari tours in India and abroad. Tell us the park or country you have in mind and when you can travel.
-
-### Does People Holidays help with visas and travel insurance?
-Yes. People Holidays guides you through the visa documents and the application. We also suggest suitable travel insurance options for your trip.
-
-### How does planning a holiday with People Holidays work?
-You start with a personal consultation. You share where you want to go and when and who is travelling. Our team plans the stays and transfers and sightseeing around you and keeps communication clear at every step.
-
-### What is the tagline of People Holidays?
-The tagline of People Holidays is Dream it . Plan it . Explore it.
-
-### Is People Holidays a registered brand?
-Yes. People Holidays is a registered trademark brand and the ® mark has been registered for more than 20 years.
-
-### Who leads People Holidays?
-People Holidays is led by Kumar Maisheri who has been in travel since 2000.
-
-### Where can I find People Holidays online?
-You can find People Holidays on Google Maps and Trustpilot and TripAdvisor. Our official website and social pages are listed below.
+14, Kapeesh Mall, 1st Floor, M G Road, Mulund West, Mumbai 400080. Above Monginis Cake Shop, near Mulund Railway Station.
 
 ## Contact People Holidays
 
-* Call: +91 98203 89595
-* WhatsApp: https://wa.me/919324455999
-* Email: peopleholidays@gmail.com
-* Website: https://www.peopleholidays.in/
-* Directions: https://www.google.com/maps/dir/?api=1&destination=19.1730097%2C72.9560391
+[Draft a WhatsApp enquiry](https://wa.me/919324455999?text=Hello%20People%20Holidays%2C%20I%20found%20your%20GitHub%20travel%20planning%20guides.%20Could%20you%20help%20me%20compare%20two%20holiday%20options%20for%20my%20travel%20dates%3F) · [plan@peopleholidays.in](mailto:plan@peopleholidays.in) · Call +91 98203 89595  
+[Get directions](https://www.google.com/maps/dir/?api=1&destination=19.1730097%2C72.9560391) · [People Holidays website](https://www.peopleholidays.in/)
 
 ## Follow People Holidays
+
+*Dream it. Plan it. Explore it.*
 
 * Instagram: https://www.instagram.com/peopleholidays/
 * Facebook: https://www.facebook.com/peopleholidayz
